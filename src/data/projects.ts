@@ -91,5 +91,6 @@ export const projects: Project[] = [
     result:
       "Four pages with responsive layouts, data-driven controls, keyboard interaction, and a working mobile menu.",
     codeUrl: `${github}/space-tourism`,
+    liveUrl: "https://mahaceesay84-stack.github.io/space-tourism/",
   },
 ];
