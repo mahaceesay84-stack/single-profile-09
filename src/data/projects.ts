@@ -77,4 +77,19 @@ export const projects: Project[] = [
     result: "A clean, mobile-friendly way to organize day-to-day tasks.",
     codeUrl: `${github}/my-todo-app-website.com`,
   },
+  {
+    id: 5,
+    title: "Space Tourism",
+    summary:
+      "A responsive four-page space tourism experience with destination, crew, and technology selectors.",
+    image: "projects/space-tourism.png",
+    alt: "Desktop screenshot of the Space Tourism home page",
+    stack: ["JavaScript", "Vite", "Tailwind CSS"],
+    problem:
+      "The four-page challenge needed consistent responsive layouts and working interactions across every page.",
+    role: "Completed the Home, Destination, Crew, and Technology pages with keyboard-accessible selectors and mobile navigation, using the supplied content and assets.",
+    result:
+      "Four pages with responsive layouts, data-driven controls, keyboard interaction, and a working mobile menu.",
+    codeUrl: `${github}/space-tourism`,
+  },
 ];
